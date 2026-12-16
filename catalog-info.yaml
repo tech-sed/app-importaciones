@@ -1,0 +1,22 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: app-importaciones
+  title: App Importaciones
+  description: Aplicación web Next.js con Supabase para gestión de importaciones, con clasificación de posiciones arancelarias (NCM) asistida por IA. Fork de JoaquinSerna/app-importaciones.
+  labels:
+    tech-sed.com/tier: "3"
+    tech-sed.com/business-type: experimental
+  annotations:
+    github.com/project-slug: tech-sed/app-importaciones
+    backstage.io/source-location: url:https://github.com/tech-sed/app-importaciones/tree/main/
+  tags:
+    - nextjs
+    - react
+    - typescript
+    - supabase
+    - importaciones
+spec:
+  type: service
+  owner: group:default/development
+  lifecycle: experimental
